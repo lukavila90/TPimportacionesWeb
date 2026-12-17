@@ -1,0 +1,196 @@
+/* ==========================================================================
+   1. VARIABLES Y RESET
+   Centralizamos colores y tipografías acá para no repetir valores sueltos
+   (magic numbers) por todo el sitio.
+   ========================================================================== */
+:root {
+    --color-primary: #0066FF;     /* Azul Eléctrico: botones principales */
+    --color-primary-hover: #0052CC; /* Azul Hover: al pasar el mouse */
+    --color-accent: #00D2FF;      /* Cián Neón: detalles, iconos y brillo */
+    --color-bg: #020B24;          /* Azul Medianoche: fondo general de la web */
+    --color-surface: #0D1B3E;     /* Azul Superficie: tarjetas, menús o cajas */
+    --color-text: #FFFFFF;        /* Blanco Puro: texto principal */
+    --color-text-muted: #E2ECF8;  /* Azul Hielo: subtítulos o texto secundario */
+
+  /*Google Fonts*/
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+  /* Flexbox en columna a nivel body: el footer siempre queda al final,
+     incluso en páginas con poco contenido. */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* button-cta */
+.button{
+    display: inline-block;
+    padding: 0.8rem 1.8rem;
+    border: none;
+    border-radius: 30px;
+    font-family: var(--color-accent);
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.button-primary{
+    background-color: var(--color-primary);
+    color: var(--color-text);
+    border: 2px solid var(--color-primary);
+    border-radius: 5px;
+    padding: 0.5rem;
+}
+
+.button-primary:hover{
+    border: 2px solid var(--color-primary-hover);
+    border-radius: 5px;
+    padding: 0.5rem;
+    background-color:var(--color-primary-hover);
+    transform: translateY(-2px);
+}
+
+.button-secondary{
+    background-color: var(--color-surface);
+    color: var(--color-primary);
+    border: 2px solid var(--color-primary);
+    border-radius: 5px;
+    padding: 0.5rem;
+}
+
+.button-secondary:hover{
+    background-color:  var(--color-primary-hover);
+    color: var(--color-text);
+}
+
+img{
+    max-width: 100%;
+    display: block;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+ul{
+    list-style: none;
+}
+/* ==========================================================================
+   2. HEADER Y NAV
+   Flexbox con justify-content: space-between para separar logo y links
+   a los extremos del header.
+   ========================================================================== */
+header{
+    width: 100%;
+    background-color: var(--color-bg);
+    padding: 1rem 8%;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.logo{
+    height: 55px;      
+    width: auto;       
+    display: block;    
+    object-fit: contain;
+}
+.navlinks{
+    display: flex;
+    gap: 1.8rem;
+}
+.navlinks a{
+    color: var(--color-text);
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    transition: var(--color-text-muted) 0.2s;
+    width: 100%;
+}
+
+.navlinks a:hover,
+.navlinks a.active{
+    color: var(--color-accent);
+}
+
+/* ==========================================================================
+   3. FOOTER
+   ========================================================================== */
+footer{
+  background-color: var(--color-bg);
+  text-align: center;
+  padding: 3.5rem 1rem;
+  margin-top: auto;
+}
+.footer-nav{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-top: 0;
+}
+.footer-nav a{
+    padding: 0;
+    color: var(--color-text);
+    align-items: center;  
+    font-size: 1.2rem;
+
+}
+
+footer p{
+    color: var(--color-text);    
+    gap: 0.4rem;
+    margin-top: 3rem;
+}
+
+.footer-nav a:hover {
+    color: var(--color-accent);
+}
+
+.footer-social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 3rem;
+    font-size: 1.6rem;
+    gap: 1.25rem;
+}
+.footer-social i{
+    color: var(--color-text);
+}
+
+.footer-social a:hover {
+    color: var(--color-accent);
+}
+/* ==========================================================================
+   4. BODY
+   ========================================================================== */
+body{
+    background-color: var(--color-surface);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+

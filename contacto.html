@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./assets/img/logo.PNG" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">    <link rel="stylesheet" href="./css/style.css">
+    <title>TP Importaciones - Contacto</title>
+</head>
+<body>
+    <!-- Navbar (igual que en tus otras páginas) -->
+    <header class="navbar">
+        <a href="index.html">
+            <img src="./assets/img/logo.PNG" alt="logo" class="logo">
+        </a>
+        <nav>
+            <ul class="navlinks">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="contacto.html" class="active">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección del Formulario -->
+    <main class="contacto-seccion">
+        <div class="contacto-header">
+            <h1>Contactanos</h1>
+            <p>¿Tenés dudas sobre algún producto o querés consultar precios mayoristas? Escribinos.</p>
+        </div>
+
+        <div class="contacto-contenedor">
+            <!-- Columna Izquierda: Info directa -->
+            <div class="contacto-info">
+                <h3>Información de Contacto</h3>
+                <p>Respondemos tus consultas a la brevedad por cualquiera de nuestros canales.</p>
+
+                <div class="info-item">
+                    <strong>WhatsApp</strong>
+                    <span>+54 9 11 1234-5678</span>
+                </div>
+
+                <div class="info-item">
+                    <strong>Correo Electrónico</strong>
+                    <span>ventas@tpimportaciones.com</span>
+                </div>
+
+                <div class="info-item">
+                    <strong>Horarios de Atención</strong>
+                    <span>Lunes a Viernes de 9:00 a 18:00 hs</span>
+                </div>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d595.2713309746113!2d-68.060493782104!3d-38.95492772909662!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1ses!2sar!4v1797520192623!5m2!1ses!2sar" 
+                height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+
+            <!-- Columna Derecha: Formulario -->
+            <form action="#" method="POST" class="contacto-form">
+                <div class="form-grupo">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej: Juan Pérez" required>
+                </div>
+
+                <div class="form-fila">
+                    <div class="form-grupo">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" placeholder="juan@ejemplo.com" required>
+                    </div>
+
+                    <div class="form-grupo">
+                        <label for="telefono">Teléfono / WhatsApp</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="Ej: 11 2345 6789">
+                    </div>
+                </div>
+
+                <div class="form-grupo">
+                    <label for="asunto">Motivo de consulta</label>
+                    <select id="asunto" name="asunto">
+                        <option value="producto">Consulta por un producto</option>
+                        <option value="mayorista">Compra mayorista</option>
+                        <option value="envios">Envíos y entregas</option>
+                        <option value="otro">Otro motivo</option>
+                    </select>
+                </div>
+
+                <div class="form-grupo">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribí acá tu consulta..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+            </form>
+        </div>
+    </main>
+    <footer>
+        <ul class="footer-nav">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+        <div class="footer-social">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>          
+            <a href="#" aria-label="Whatsapp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#" aria-label="Google Maps"><i class="fa-solid fa-location-dot"></i></a>
+        </div>
+        <p>&copy; 2026 TP Importaciones. Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>
